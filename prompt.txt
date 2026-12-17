@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Night Shift Operator Retro, IMAGE]
+Builder, JANGAN bundle/submit. Slug: u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e. Verifikasi API competition brief/rules/requirements/entry-fee/quota(0; berbayar/sosial→stop)/leaderboard.
+6 konsep berbeda, rank-drafts.py, terkuat+paling beda klaster. PNG cp ke repo selama sesi, main.py baca via __file__ bukan base64, entry.png exact $MAKEFUN_OUTPUT_DIR (sesuaikan rules bila ternyata teks).
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/nightshift-e1-<rand4>-kitdl, init ~/workspace/makefun/nightshift-e1-<rand4>. Flag→karantina rebuild nol.
+Tulis→jalanin→EDIT→jalanin→commit, README 3 badge LIVE slug, prompt.txt, repo baru, gh-flow push/about/verify, guard PASS.
+Handoff lengkap.
